@@ -1,0 +1,43 @@
+{
+    "contactdata":[
+        {
+            "img":"src/assets/icons/location1.png",
+            "text":"Abohar,punjab,India 152116"
+        },
+        {
+            "img":"src/assets/icons/call1.png",
+            "text":"7973883615"
+        },
+        {
+            "img":"src/assets/icons/email.png",
+            "text":"pinky361511@gmail.com"
+        }
+    ],
+
+    "socialicon":[
+        {
+            "icons":"src/assets/icons/twitter.png"
+        },
+         {
+            "icons":"src/assets/icons/facebook.png"
+        },
+         {
+            "icons":"src/assets/icons/instagram.png"
+        },
+         {
+            "icons":"src/assets/icons/youtube.png"
+        },
+         {
+            "icons":"src/assets/icons/linkedin.png"
+        }, 
+        {
+            "icons":"src/assets/icons/pinterest.png"
+        }
+    ],
+
+    "explorwork":[
+        {
+            "img":""
+        }
+    ]
+}

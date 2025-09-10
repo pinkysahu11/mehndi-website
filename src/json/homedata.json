@@ -1,0 +1,70 @@
+{
+    "navbar":[
+        {
+            "nav": "Home"
+        },
+        {
+            "nav": "About"
+        },
+        {
+            "nav": "Services"
+        },
+        {
+            "nav": "Why Us"
+        },
+        {
+            "nav": "Gallery"
+        },
+        {
+            "nav": "Contact us "
+        }
+    ],
+    "mehndiImg":[
+        {
+            "img":"src/assets/images/welcome1.webp",
+            "img1":"src/assets/images/bride4.jpg",
+            "type": "Bridal Mehndi Designs"
+        },
+          {
+            "img":"src/assets/images/welcome2.webp",
+            "img1":"src/assets/images/front1.avif",
+            "type": "Front Hand Mehndi designs"
+        },
+
+          {
+            "img":"src/assets/images/welcome7.webp",
+            "img1":"src/assets/images/back3.jpg.avif",
+            "type": "Back Hand Mehndi Designs"
+
+        },
+          {
+            "img":"src/assets/images/welcome5.webp",
+            "img1":"src/assets/images/palm1.webp",
+            "type": "palm Mehndi Designs"
+
+
+        },
+         {
+            "img1":"src/assets/images/fullhand1.jpg",
+            "type": "Full Hand Mehndi Designs" 
+         },
+         {
+            "img1":"src/assets/images/leg2.jpg",
+            "type": "Leg Mehndi Designs"
+            
+         },
+         {
+              
+            "img1":"src/assets/images/unique1.avif",
+            "type": "Unique Mehndi Designs"
+
+         },
+          {
+              
+            "img1":"src/assets/images/minimal3.webp",
+            "type": "Minimal Mehndi Designs"
+
+         }
+        
+    ]
+}
